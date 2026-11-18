@@ -1,6 +1,6 @@
 package com.example.gatehouse.management.controller;
 
-import com.example.gatehouse.management.dto.responseDto.LoginRequest;
+import com.example.gatehouse.management.dto.requestDto.LoginRequest;
 import com.example.gatehouse.management.dto.responseDto.LoginResponse;
 import com.example.gatehouse.management.service.AuthenticationService;
 import jakarta.validation.Valid;
